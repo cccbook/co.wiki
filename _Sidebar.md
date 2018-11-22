@@ -6,7 +6,7 @@
 * [第 4 章 機器語言](04-MachineLanguage)
 * [第 5 章 計算機結構](05-ComputerArchitecture)
 
-## 附錄
+## 補充
 
 * [從 C 到組合語言](https://github.com/cccbook/sp/wiki/c2asm)
 * [Nand2tetris 投影片](https://github.com/cccbook/sp/wiki/n2tSlide)
